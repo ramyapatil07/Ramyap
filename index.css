@@ -1,0 +1,78 @@
+body{
+
+    background-color: linear-gradient(#ca96a8,#e1c6ce);
+    font-family: Arial;
+}
+
+.nav-wrapper{
+    background-color:#a0446d;
+}
+
+.hero{
+    background: #f7b2cc;
+    padding: 70px;
+    text-align: center;
+    color: #7a1f46;
+    border-radius: 15px;
+    margin: 20px;
+}
+.hero-btn{
+    background: #a0446d;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+}
+.hero-btn:hover{
+    background: #7a1f46;
+}
+
+.theme-box{
+    background:white;
+    border-radius:10px;
+    padding:10px;
+    margin:10px;
+    border:2px solid #f8bbd0;
+    text-align:center;
+    transition: 0.3s;
+}
+.theme-box:hover{
+    transform:scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+.order-btn{
+    background: #a0446d;
+    color: white;
+    border: none;
+    padding: 8px 18px;
+    border-radius:6px;
+    cursor:pointer;
+}
+.order-btn:hover{
+    background: #7a1f46;
+}
+.nav-wrapper ul li a:hover{
+    background: #7a1f46;
+    border-radius: 5px;
+}
+.banner{
+    text-align:center;
+    padding:20px;
+    color:#8f3559;
+}
+
+.footer{
+    background:#88265a;
+    color:white;
+    text-align:center;
+    padding:10px;
+}
+.fade{
+    animation: fadein 1.5s;
+    animation-fill-mode: forwards;
+}
+@keyframes fadein{
+    from{opacity:0;}
+    to{opacity:1;}
+}

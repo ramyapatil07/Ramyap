@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Bloom Haven</title>
+<link rel="stylesheet"href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+<link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css">
+<link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+<nav>
+<div class="nav-wrapper">
+<a href="#" class="brand-logo center">Bloom Haven</a>
+<ul class="left">
+<li><a href="#">Home</a></li>
+<li><a href="#">Menu</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+
+<ul class="right">
+<li> 
+    <a href="#enquiryModal" class="btn light pink modal-trigger">
+                    Enquiry</a>
+</li>
+</ul>
+</div>
+
+</nav>
+<div class="hero fade">
+<h1>Fresh Flowers for Every Occasion</h1>
+<p>Handcrafted Bouquets With Love💐</p>
+<a href="#bouquets" class="hero-btn">Shop Now</a>
+</div>
+
+<div class="container">
+<div class="row">
+
+<div class="col-md-4">
+<div class="theme-box">
+<img src="https://gulmahal.in/wp-content/uploads/2025/03/FLORA-Pink-Tulip-Bouquet-2-bd18b823.png.webp" class="img-fluid">
+<h5>Tulip Bouquet</h5>
+<p>₹950</p>
+<a href="order.html?name=Tulip%20Bouquet&price=950" class="order-btn">Order Now</a>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="theme-box">
+<img src="https://images.unsplash.com/photo-1543409777-30250849aa3e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8c3VuZmxvd2VyJTIwYm91cXVldHxlbnwwfHwwfHx8MA%3D%3D" class="img-fluid">
+<h5>Sunflower Bouquet</h5>
+<p>₹750</p>
+<a href="order.html?name=Sunflower%20Bouquet&price=750" class="order-btn">Order Now</a>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="theme-box">
+<img src="https://cdn.flowersnfruits.com/uploads/product/flowers_n_fruits/OCT2024/1728452397776-BouquetofPinkRoses.webp" class="img-fluid">
+<h5>Rose Bouquet</h5>
+<p>₹850</p>
+<a href="order.html?name=Rose%20Bouquet&price=850" class="order-btn">Order Now</a>
+</div>
+</div>
+
+</div>
+</div>
+<div class="container">
+<div class="row">
+
+<div class="col-md-6">
+<div class="theme-box">
+
+<img src="https://images.unsplash.com/photo-1487070183336-b863922373d4?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8Zmxvd2VyJTIwc2hvcHxlbnwwfHwwfHx8MA%3D%3D" class="img-fluid">
+<h6>Bloom Haven Shop</h6>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="theme-box">
+<img src="https://images.squarespace-cdn.com/content/v1/57451c424c2f85ae9b18f48d/f4dd0f0b-cc95-462c-ab69-75c9776efbe5/Claudia+Lapena+-+8863E380-4607-4AAE-8E14-3D5835AF21BE.jpeg?format=1000w" class="img-fluid">
+<h6>Inside View</h6>
+</div>
+</div>
+<div id="enquiryModal" class="modal">
+    <div class="modal-content">
+        <h5>Enquiry Form</h5>
+        <form>
+            <div class="input-field">
+                <input type="text" id="name">
+                <label for="name">Name</label>
+            </div>
+
+            <div class="input-field">
+                <input type="email" id="email">
+                <label for="email">Email</label>
+            </div>
+
+            <div class="input-field">
+                <textarea id="message" class="materialize-textarea"></textarea>
+                <label for="message">Message</label>
+            </div>
+
+            <button class="btn light pink waves-effect waves-light" type="submit">
+                Submit
+            </button>
+        </form>
+    </div>
+</div>
+
+<div class="container">
+<div class="theme">
+
+</div>
+</div>
+
+</form>
+
+</div>
+</div>
+<div class="footer">
+<p>Bloom Haven💐 | Bloom With Love</p>
+</div>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        var elems = document.querySelectorAll('.modal');
+        M.Modal.init(elems);
+    });
+</script>
+</body>
+</html>
+
